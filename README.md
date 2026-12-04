@@ -520,7 +520,7 @@ There is no automated test suite yet. This is the manual smoke test used before 
 
 ## Author
 
-Built by **Shrestha Sengupta** as a Mini Project for the Master of Computer Applications (SY MCA, 2026-2027) at **Dr. Vishwanath Karad MIT World Peace University, Pune**, under the guidance of **Mr. Kaustubh Keer**.
+Built by **Shrestha Sengupta** 
 
 ## License
 
